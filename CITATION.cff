@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Physics-Informed Neural Network for Triaxial Stress-Strain Modelling and Undrained Strength Estimation"
+type: software
+authors:
+  - family-names: Kurniawan
+    given-names: Aditya Dwi
+    affiliation: "Department of Civil Engineering, Faculty of Engineering, University of Bengkulu, Indonesia"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-29
+keywords:
+  - physics-informed neural network
+  - triaxial test
+  - undrained shear strength
+  - modified Duncan-Chang model
+  - geotechnical engineering
+references:
+  - type: data
+    title: "Triaxial test dataset"
+    authors:
+      - name: cleophaschebii
+    year: 2023
+    url: "https://www.kaggle.com/datasets/cleophaschebii/triaxial-dataset"

@@ -1,0 +1,22 @@
+# data that may not be redistributed, and derived copies
+data/*.csv
+data/processed/
+
+# large or temporary outputs
+results/curves.pkl
+results/*_quick*
+results/tables_quick/
+results/figures_quick/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+{
+  "n_records": 84,
+  "n_seating": 5,
+  "n_modelling": 79,
+  "q_peak_kPa": 94.19,
+  "eps_peak_pct": 7.907895,
+  "cu_kPa": 47.095,
+  "q_at_15pct_kPa": 91.51600034959985,
+  "q_end_kPa": 88.59,
+  "eps_end_pct": 18.973684,
+  "disp_rate_mm_per_min": 1.1083188899707892,
+  "strain_rate_pct_per_min": 1.4583143289089333,
+  "area_check_max_diff_mm2": 0.0004991596304080304
+}
